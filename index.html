@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Digital Clock + Timer + Alarm</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Digital Clock</h1>
+  <div id="clock"></div>
+
+  <h2>Timer</h2>
+  <input type="number" id="timerMinutes" placeholder="Minutes">
+  <input type="number" id="timerSeconds" placeholder="Seconds">
+  <button onclick="startTimer()">Start</button>
+  <button onclick="resetTimer()">Reset</button>
+  <div id="timerDisplay"></div>
+
+  <h2>Alarm</h2>
+  <input type="time" id="alarmTime">
+  <button onclick="setAlarm()">Set Alarm</button>
+  <div id="alarmStatus"></div>
+
+  <audio id="alarmSound">
+    <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=" type="audio/wav">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
